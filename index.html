@@ -95,21 +95,23 @@
     pointer-events: none;
   }
   .hero > * { position: relative; }
-  .seal {
-    width: 46px;
-    height: 46px;
-    margin: 0 auto 10px;
-    border-radius: 11px;
-    background: linear-gradient(150deg, #b9382c, #8c2219);
-    border: 2px solid #e6c47e;
-    display: grid;
-    place-items: center;
-    font-family: var(--serif);
-    font-size: 25px;
-    font-weight: 800;
-    color: #f7dfa6;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
-    line-height: 1;
+  .koni-ring {
+    width: 138px;
+    height: 138px;
+    margin: 2px auto 12px;
+    border-radius: 50%;
+    padding: 4px;
+    background: conic-gradient(from 210deg, #f7e0ad, #b47c2b, #f2d79a, #8a5a1a, #f7e0ad);
+    box-shadow: 0 0 0 1px rgba(232, 194, 122, 0.25), 0 14px 40px rgba(0, 0, 0, 0.55), 0 0 64px rgba(232, 194, 122, 0.2);
+  }
+  .koni-ring img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 34%;
+    border-radius: 50%;
+    display: block;
+    border: 2px solid #1a0b10;
   }
   .hero h1 {
     font-family: var(--serif);
@@ -1185,7 +1187,9 @@
 <body>
 <div class="wrap">
   <header class="hero">
-    <div class="seal" aria-hidden="true">福</div>
+    <div class="koni-ring">
+      <img src="en/koni-blue-2027-hero.jpg" alt="동해 바다 일출을 등지고 파란 금박 한복을 입은 코니" width="512" height="512" />
+    </div>
     <h1>시골푸들 사주 · 띠별 운세</h1>
     <p class="sub">한 줄 결론부터 시원하게 — 내 사주 정밀 풀이, 고민별 입구 카드, 두 사람 궁합, 그리고 2027 정미년 신년운까지.</p>
     <div class="date-pill" id="todayLabel">날짜를 불러오는 중…</div>
