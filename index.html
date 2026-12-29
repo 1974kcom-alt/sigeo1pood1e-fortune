@@ -1256,6 +1256,69 @@
   .yt-cta a{animation:none}
   .yt-cta-ar{animation:none}
 }
+
+/* ═══════════ v5: 깔끔 다이어트 — 핵심 요약 1장 + 기본 접힘 토글 카드 ═══════════ */
+.saju-head{padding:2px 2px 0;background:transparent;border:0;border-radius:0;box-shadow:none;color:var(--ink);overflow:visible}
+.saju-head::before{display:none}
+.saju-head .sh-kicker{color:var(--gold-ink);font-size:11px;letter-spacing:1px}
+.sh-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:2px 0 6px}
+.saju-head .sh-title{margin:0;font-size:20px;color:var(--ink);line-height:1.3}
+.saju-head .acc-all{margin:0;min-height:34px;padding:5px 11px;border-radius:999px;border:1px solid var(--line2);background:var(--card2);color:var(--ink2);font-size:12px}
+.saju-head .acc-all:active{background:#fbf0d2}
+.saju-head .sh-meta{gap:5px}
+.saju-head .sh-pill{padding:3px 8px;background:#fbf3e2;border:1px solid var(--line);color:var(--ink2);font-size:11.5px}
+.result{padding:14px 12px 16px}
+@media (min-width:560px){.result{padding:20px 18px 20px}}
+.v4-hero{margin-top:4px;padding:15px 13px 12px;border-radius:20px}
+.v4-hero-line{font-size:20px;line-height:1.45;margin:6px 0 0}
+.core-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.core-card{display:flex;flex-direction:column;align-items:stretch;gap:5px;min-width:0;min-height:104px;padding:10px 10px 9px;border-radius:14px;border:1px solid rgba(232,196,126,.8);background:linear-gradient(180deg,#fffdf7,#fbf1dd);color:var(--ink);text-align:left;cursor:pointer;box-shadow:0 4px 12px rgba(20,10,5,.2);transition:transform .1s ease,box-shadow .15s ease}
+.core-card:active{transform:scale(.98);box-shadow:0 2px 6px rgba(20,10,5,.2)}
+.core-k{display:flex;align-items:center;gap:5px;font-size:12px;font-weight:800;color:#7f580c;letter-spacing:-.1px}
+.core-k .ic{font-size:15px;line-height:1}
+.core-k .core-ar{margin-left:auto;font-size:12px;color:#9a7a3a}
+.core-line{font-family:var(--serif);font-weight:800;font-size:14px;line-height:1.45;color:var(--ink);word-break:keep-all;letter-spacing:-.2px}
+.core-badge{margin-top:auto;align-self:flex-start;display:inline-block;max-width:100%;padding:2px 8px 3px;border-radius:999px;background:#7d1f18;color:#ffe6ae;font-size:10.5px;font-weight:800;line-height:1.45;word-break:keep-all}
+.v4-hero-sub{margin:9px 2px 0;font-size:11px;line-height:1.6;color:#cbb28c;word-break:keep-all}
+.worry-wrap{margin-top:8px;padding:9px 11px 10px;border-radius:14px;box-shadow:none}
+.worry-title{font-size:13.5px;display:flex;align-items:baseline;flex-wrap:wrap;gap:0 6px}
+.worry-title span{font-size:11.5px}
+.worry-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+.worry-chip{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:4px 11px 4px 7px;border-radius:999px;border:1px solid var(--line2);background:var(--card);color:var(--ink);font-family:var(--serif);font-weight:800;font-size:13.5px;line-height:1.3;cursor:pointer}
+.worry-chip .wc-seal{width:22px;height:22px;border-radius:7px;font-size:11.5px}
+.worry-chip:active{transform:scale(.97);background:#fff6ee}
+details.det-card{margin:8px 0 0;border:1px solid var(--line2);border-radius:16px;background:var(--card);box-shadow:0 4px 14px rgba(58,38,20,.05);overflow:hidden;scroll-margin-top:76px}
+details.det-card > summary{list-style:none;display:flex;align-items:center;gap:10px;width:100%;min-height:56px;padding:11px 13px;cursor:pointer;color:var(--ink);text-align:left}
+details.det-card > summary::-webkit-details-marker{display:none}
+details.det-card > summary:active{background:#faf3e6}
+details.det-card[open]{border-color:var(--gold-line)}
+details.det-card[open] > summary{background:#fffaf0}
+.det-tt{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+.det-title{font-family:var(--serif);font-weight:800;font-size:16.5px;line-height:1.35;color:var(--ink);word-break:keep-all}
+.det-title small{font-family:var(--sans);font-weight:600;font-size:11.5px;color:var(--muted);margin-left:5px}
+.det-punch{font-size:13px;font-weight:800;line-height:1.45;color:var(--red2);word-break:keep-all;letter-spacing:-.1px}
+.det-sub{font-size:11.5px;font-weight:600;color:var(--muted);line-height:1.45;word-break:keep-all}
+.det-ico{flex:0 0 auto;width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:var(--soft);color:var(--red2);font-weight:800;font-size:13px}
+.det-ico::before{content:"▾"}
+details.det-card[open] .det-ico::before{content:"▴"}
+.det-body{padding:4px 14px 16px;border-top:1px dashed var(--line)}
+details.acc.det-card{margin-top:8px}
+details.acc .acc-head{min-height:56px}
+details.acc .acc-body{padding:4px 14px 16px}
+details.acc[open]{border-color:var(--gold-line)}
+details.acc[open] .acc-ico::before{content:"▴"}
+details.v4-sec{padding:0;margin:8px 0 0}
+details.v4-sec > summary{padding:12px 13px}
+details.v4-life{border:1px solid var(--gold-line);background:linear-gradient(180deg,#fffdf8,#fdf6e6)}
+.det-mini{margin:10px 0 0;border:1px dashed var(--line2);border-radius:14px;background:#f3ead9;padding:0 12px}
+.det-mini > summary{list-style:none;display:flex;align-items:center;min-height:42px;cursor:pointer;font-size:12.5px;font-weight:800;color:var(--muted);word-break:keep-all}
+.det-mini > summary::-webkit-details-marker{display:none}
+.det-mini > summary::after{content:"▾";margin-left:auto;font-size:13px}
+.det-mini[open] > summary::after{content:"▴"}
+.det-mini .saju-privacy{margin-top:0;padding:2px 0 12px;border:0;background:transparent}
+.glossary{margin-top:8px}
+.glossary summary{list-style:none}
+.glossary summary::-webkit-details-marker{display:none}
 </style>
 </head>
 <body>
@@ -3495,7 +3558,7 @@ var SajuView = (function () {
   var HOUR_RANGE = ["23:00~01:00", "01:00~03:00", "03:00~05:00", "05:00~07:00", "07:00~09:00", "09:00~11:00", "11:00~13:00", "13:00~15:00", "15:00~17:00", "17:00~19:00", "19:00~21:00", "21:00~23:00"];
   var WEEKDAY = ["일", "월", "화", "수", "목", "금", "토"];
 
-  var DEFAULTS = { myeong: true, y2026: true, y2027: false, card: false, late: false };
+  var DEFAULTS = { myeong: false, y2026: false, y2027: false, card: false, late: false };
 
   function gz(s, b) { return E.STEMS[s] + E.BRANCHES[b] + "(" + E.STEMS_KO[s] + E.BRANCHES_KO[b] + ")"; }
   function gzH(s, b) { return E.STEMS[s] + E.BRANCHES[b]; }
@@ -3691,14 +3754,14 @@ var SajuView = (function () {
   function punchOf(ch, id) { return (typeof KoniV4 !== "undefined" && KoniV4.punch) ? KoniV4.punch(ch, id) : ""; }
   function balOf(ch, id, html) { var b = (typeof KoniV4 !== "undefined" && KoniV4.balance) ? KoniV4.balance(ch, id) : ""; return b + html; }
   function acc(id, num, title, sub, punch, open, body) {
-    return '<section class="acc' + (open ? " open" : "") + '" id="acc-' + id + '">' +
-      '<button type="button" class="acc-head" data-acc="' + id + '" aria-expanded="' + (open ? "true" : "false") + '" aria-controls="accbody-' + id + '">' +
+    return '<details class="acc det-card" id="acc-' + id + '"' + (open ? " open" : "") + '>' +
+      '<summary class="acc-head">' +
         '<span class="acc-num">' + num + '</span>' +
         '<span class="acc-tt"><span class="acc-title">' + title + '</span>' + (punch ? '<span class="acc-punch">' + punch + '</span>' : '') + (sub ? '<span class="acc-sub">' + sub + '</span>' : '') + '</span>' +
         '<span class="acc-ico" aria-hidden="true"></span>' +
-      '</button>' +
-      '<div class="acc-body" id="accbody-' + id + '"' + (open ? "" : " hidden") + '>' + body + '</div>' +
-    '</section>';
+      '</summary>' +
+      '<div class="acc-body" id="accbody-' + id + '">' + body + '</div>' +
+    '</details>';
   }
 
   /* ══════════ 01 명식 ══════════ */
@@ -4097,11 +4160,12 @@ var SajuView = (function () {
 
   /* ══════════ 안내 ══════════ */
   function notice(ch) {
-    return '<div class="saju-privacy">' +
+    return '<details class="det-mini" id="sajuNotice"><summary>🔒 개인정보 보호 · 만세력 계산 근거 · 안내</summary>' +
+      '<div class="saju-privacy">' +
       '<div class="sp-row"><b>개인정보 보호</b><br>입력한 생년월일시는 서버에 전송·저장되지 않으며, 오직 이 기기 안에서만 계산됩니다. 창을 닫으면 입력값은 사라집니다.</div>' +
       '<div class="sp-row"><b>만세력 계산 근거</b><br>연주·월주: 한국천문연구원 24기 입기 시각(1920–2100, 2026-12-17 판, 한국표준시) · 일주: 율리우스일(JDN) (JDN + 49) mod 60 · 음양력: 한국 음력 데이터(1929~2028) · 시주: 五子遁(오자둔). 자시(子時, 23:00~01:00)는 다음 날 일주로 계산합니다.</div>' +
       '<div class="sp-row"><b>안내</b><br>재미와 자기점검용 전통 명리 해석이며, 재무·건강·법률 결정은 실제 사실과 전문가 판단을 우선하세요.</div>' +
-      '</div>';
+      '</div></details>';
   }
 
   /* ══════════ v4.4 명리 용어 한 줄 사전 ══════════ */
@@ -4127,14 +4191,16 @@ var SajuView = (function () {
     var lun = ch.lunar;
     var head = '<div class="saju-head">' +
       '<div class="sh-kicker">萬歲曆 四柱八字 · 사주 정밀 풀이</div>' +
-      '<h2 class="sh-title">내 사주 정밀 풀이</h2>' +
+      '<div class="sh-row">' +
+        '<h2 class="sh-title">내 사주 정밀 풀이</h2>' +
+        '<button type="button" class="acc-all" data-acc-all="1">모두 펼치기</button>' +
+      '</div>' +
       '<div class="sh-meta">' +
         '<span class="sh-pill">양력 ' + ch.solar.y + '. ' + ch.solar.m + '. ' + ch.solar.d + '</span>' +
         '<span class="sh-pill">음력 ' + lun.y + '. ' + lun.m + '. ' + lun.d + (lun.leap ? ' (윤달)' : '') + '</span>' +
         '<span class="sh-pill">' + (ch.gender === "M" ? "남 男" : "여 女") + ' · ' + ch.age2026 + '세(2026)</span>' +
         '<span class="sh-pill">' + hourTxt + ' · ' + (ch.hasHour ? "四柱" : "三柱") + '</span>' +
       '</div>' +
-      '<button type="button" class="acc-all" data-acc-all="1">모두 펼치기</button>' +
     '</div>';
 
     var secs = [
@@ -4145,8 +4211,9 @@ var SajuView = (function () {
       acc("late", "05", "平生의 結(평생의 결) · 晚年福(말년복)", "중년 이후의 흐름과 하늘의 조언", punchOf(ch, "late"), isOpen("late"), balOf(ch, "late", secLate(ch)))
     ];
     var top = (typeof KoniV4 !== "undefined" && KoniV4.topSections) ? KoniV4.topSections(ch) : "";
+    var core = (typeof KoniV4 !== "undefined" && KoniV4.coreSections) ? KoniV4.coreSections(ch) : "";
     var extra = (typeof KoniV4 !== "undefined" && KoniV4.extraSections) ? KoniV4.extraSections(ch) : "";
-    return head + top + glossaryBox() + secs.join("") + extra + notice(ch);
+    return head + top + core + secs.join("") + extra + glossaryBox() + notice(ch);
   }
 
   function welcome() {
@@ -4316,55 +4383,44 @@ var SajuApp = (function () {
     syncAllBtn();
   }
 
+  function detailEl(id) {
+    if (!id) return null;
+    var el = document.getElementById(id);
+    if (el && el.tagName === "DETAILS") return el;
+    el = document.getElementById("acc-" + id);
+    if (el && el.tagName === "DETAILS") return el;
+    return null;
+  }
   function openIds(ids, scrollId) {
     (ids || []).forEach(function (id) {
       state.open[id] = true;
-      var sec = $("acc-" + id);
-      if (!sec) return;
-      var head = sec.querySelector(".acc-head"), body = sec.querySelector(".acc-body");
-      if (head) head.setAttribute("aria-expanded", "true");
-      if (body) body.hidden = false;
-      sec.classList.add("open");
+      var el = detailEl(id);
+      if (el) el.open = true;
     });
     syncAllBtn();
     if (scrollId) {
       window.setTimeout(function () {
         var el = document.getElementById(scrollId) || document.getElementById("acc-" + scrollId);
         if (!el) return;
+        if (el.tagName === "DETAILS") el.open = true;
         try { el.scrollIntoView({ behavior: "smooth", block: "start" }); }
         catch (e) { el.scrollIntoView(); }
       }, 30);
     }
   }
 
-  function toggleAcc(id) {
-    var sec = $("acc-" + id);
-    if (!sec) return;
-    var head = sec.querySelector(".acc-head"), body = sec.querySelector(".acc-body");
-    var on = head.getAttribute("aria-expanded") !== "true";
-    state.open[id] = on;
-    head.setAttribute("aria-expanded", on ? "true" : "false");
-    if (body) body.hidden = !on;
-    sec.classList.toggle("open", on);
-    syncAllBtn();
-  }
-  function isOpen(id) {
-    return state.open[id] !== undefined ? !!state.open[id] : !!V.DEFAULTS[id];
+  function allTopDetails() {
+    return Array.prototype.slice.call(els.result.querySelectorAll("details.det-card"));
   }
   function allOpen() {
-    for (var i = 0; i < OPT_KEYS.length; i++) if (!isOpen(OPT_KEYS[i])) return false;
+    var ds = allTopDetails();
+    if (!ds.length) return false;
+    for (var i = 0; i < ds.length; i++) if (!ds[i].open) return false;
     return true;
   }
   function setAll(on) {
-    OPT_KEYS.forEach(function (id) {
-      state.open[id] = on;
-      var sec = $("acc-" + id);
-      if (!sec) return;
-      var head = sec.querySelector(".acc-head"), body = sec.querySelector(".acc-body");
-      head.setAttribute("aria-expanded", on ? "true" : "false");
-      if (body) body.hidden = !on;
-      sec.classList.toggle("open", on);
-    });
+    allTopDetails().forEach(function (d) { d.open = on; });
+    OPT_KEYS.forEach(function (id) { state.open[id] = on; });
     syncAllBtn();
   }
   function syncAllBtn() {
@@ -4394,11 +4450,13 @@ var SajuApp = (function () {
       submit();
     });
     els.result.addEventListener("click", function (ev) {
-      var t = ev.target.closest ? ev.target.closest("[data-acc], [data-acc-all]") : null;
+      var t = ev.target.closest ? ev.target.closest("[data-acc-all]") : null;
       if (!t) return;
-      if (t.hasAttribute("data-acc-all")) { setAll(!allOpen()); return; }
-      toggleAcc(t.getAttribute("data-acc"));
+      setAll(!allOpen());
     });
+    els.result.addEventListener("toggle", function (ev) {
+      if (ev.target && ev.target.tagName === "DETAILS" && ev.target.classList.contains("det-card")) syncAllBtn();
+    }, true);
   }
 
   function init(h) {
@@ -5158,9 +5216,9 @@ var KoniV4 = (function () {
   var WORRY_META = {
     classic: { han:"命", name:"정통", cta:"내 사주 펼쳐 보기", acc:["myeong"], target:"acc-myeong" },
     y2027:   { han:"未", name:"2027 신년", cta:"2027 신년 풀이 펼쳐 보기", acc:["y2027"], target:"acc-y2027" },
-    daeun:   { han:"運", name:"10년 대운", cta:"10년 대운 펼쳐 보기", acc:[], target:"v4-daeun" },
+    daeun:   { han:"運", name:"10년 대운", cta:"10년 대운 펼쳐 보기", acc:["v4-daeun"], target:"v4-daeun" },
     compat:  { han:"合", name:"궁합", cta:"두 사람 궁합 보러 가기", tab:"compat" },
-    love:    { han:"緣", name:"애정·인연", cta:"💕 애정·인연운 펼쳐 보기", acc:[], target:"v4-love" }
+    love:    { han:"緣", name:"애정·인연", cta:"💕 애정·인연운 펼쳐 보기", acc:["v4-love"], target:"v4-love" }
   };
   var WORRY_HOOK = {
     classic: "내 사주 여덟 글자, 타고난 결부터",
@@ -5227,7 +5285,11 @@ var KoniV4 = (function () {
   function worryJump(ch){
     return '<div class="worry-wrap" id="worryJump">' +
       '<div class="worry-title">고민별 바로가기 <span>궁금한 것부터 먼저 열어 드려요</span></div>' +
-      '<div class="worry-grid">' + worryGridHtml("jump", ch) + '</div></div>';
+      '<div class="worry-chips">' + WORRY_ORDER.map(function(k){
+        var w = WORRY_META[k];
+        return '<button type="button" class="worry-chip" data-worry="' + k + '" data-mode="jump">' +
+          '<span class="wc-seal" aria-hidden="true">' + w.han + '</span>' + w.name + '</button>';
+      }).join("") + '</div></div>';
   }
   function worryEntry(){
     return '<div class="worry-entry">' +
@@ -5239,31 +5301,35 @@ var KoniV4 = (function () {
   function headline(ch){
     return ilganInfo(ch).oneLine + " — 2027년 " + mBest(ch) + "에 숨통이 트입니다.";
   }
+  function coreCardsHtml(ch){
+    var ja = jobAnalysis(ch), ma = moneyAnalysis(ch), ha = healthAnalysis(ch), la = loveAnalysis(ch);
+    var cards = [
+      { id:"v4-job", ic:"🏢", k:"직업·사업", line: ja.line, badge: ja.badge },
+      { id:"v4-money", ic:"💰", k:"재물", line: MONEY_SHORT[ma.wt], badge: ma.badge },
+      { id:"v4-health", ic:"🩺", k:"건강", line: ha.line, badge: ha.badge },
+      { id:"v4-love", ic:"💕", k:"애정·인연", line: la.line, badge: la.badge }
+    ];
+    return '<div class="core-grid" role="group" aria-label="핵심 4칸 요약">' + cards.map(function(c){
+      return '<button type="button" class="core-card" data-jump="' + c.id + '" aria-label="' + c.k + ' — ' + c.line + ' 자세히 보기">' +
+        '<span class="core-k"><span class="ic" aria-hidden="true">' + c.ic + '</span>' + c.k + '<span class="core-ar" aria-hidden="true">→</span></span>' +
+        '<span class="core-line">' + c.line + '</span>' +
+        '<span class="core-badge">' + c.badge + '</span>' +
+      '</button>';
+    }).join("") + '</div>';
+  }
   function topSections(ch){
     var an=daeunAnalysis(ch);
     var sub = "가장 강한 기운은 " + oh(ch.maxElem) + " " + ch.ohangCount[ch.maxElem] + "개, 부족한 기운은 " + oh(ch.lackElem) +
       " — 用神(용신 · 부족한 곳을 채워 주는 기운)은 " + oh(ch.yongElem) + " " + (C.CAT_HAN ? C.CAT_HAN[ch.yongCat] : "") + "입니다.";
-    var tiles = [
-      {jump:"v4-daeun", k:"앞으로 황금기", v: an.ok ? (an.golden.age + "세 " + gzH(an.golden.stem, an.golden.branch) + " 대운") : "미산출"},
-      {jump:"v4-life", k:"초년·중년·말년", v: "인생 세 계절 한눈에"},
-      {jump:"acc-y2027", k:"2027 월별", v: "기회 " + mBest(ch) + " / 조심 " + mWorst(ch)},
-      {jump:"v4-daeun", k:"10년 대운", v: an.ok ? (an.current ? "지금 " + an.current.age + "세 " + gzH(an.current.stem, an.current.branch) : (an.next ? "다음 " + an.next.age + "세 " + gzH(an.next.stem, an.next.branch) : "미산출")) : "미산출"}
-    ];
-    var ja = jobAnalysis(ch), ma = moneyAnalysis(ch), ha = healthAnalysis(ch), la = loveAnalysis(ch);
-    tiles.push({jump:"v4-job", k:"🏢 직업·사업운", v: ja.tile});
-    tiles.push({jump:"v4-money", k:"💰 재물운", v: ma.tile});
-    tiles.push({jump:"v4-health", k:"🩺 건강운", v: ha.tile});
-    tiles.push({jump:"v4-love", k:"💕 애정·인연운", v: la.tile});
     var sg = samjae2027(ch.yBranch);
     var sjChip = sg ? '<button type="button" class="v4-hero-sj' + (sg.hit ? ' hit' : ' calm') + '" data-jump="acc-y2027" aria-label="2027년 내 띠 삼재 — ' + sg.badge + '. 03번 전망에서 자세히 보기">2027 삼재 · ' + sg.badge + '</button>' : '';
     var hourNote = ch.hasHour ? '' : '<div class="v2-hour-banner" id="v2HourNote"><b>⏰ 출생시각 모름 — 3기둥(년·월·일) 기준 풀이입니다.</b> 시주(時柱)에 따라 달라질 부분(말년운·시지 신살·일부 인연운·재물운)은 보류했습니다. 태어난 시를 알면 더 정확해집니다.</div>';
     return '<section class="v4-hero" id="v4Hero">' +
-      '<div class="v4-hero-top"><div class="v4-hero-k">한눈에 보는 내 사주 · 세 줄 요약</div>' + sjChip + '</div>' +
+      '<div class="v4-hero-top"><div class="v4-hero-k">한눈에 보는 내 사주 · 총운 한 줄 요약</div>' + sjChip + '</div>' +
       '<p class="v4-hero-line">' + headline(ch) + '</p>' +
+      coreCardsHtml(ch) +
       '<p class="v4-hero-sub">' + sub + '</p>' +
-      '<div class="v4-toc-grid">' + tiles.map(function(t){
-        return '<button type="button" class="v4-toc-item" data-jump="' + t.jump + '"><span class="ti-k">' + t.k + '</span><span class="ti-v">' + t.v + '</span></button>';
-      }).join("") + '</div></section>' + hourNote + worryJump(ch);
+      '</section>' + hourNote + worryJump(ch);
   }
 
   /* ---------- 아코디언 머리 한 줄 결론 ---------- */
@@ -5472,13 +5538,15 @@ var KoniV4 = (function () {
         gwiin(["일주"], 2),
         lifeHope(lLuck, best));
     }
-    return '<section class="v4-sec v4-life" id="v4-life">' +
-      '<h3>초년 · 중년 · 말년 <small>인생 세 계절로 마무리</small></h3>' +
+    return '<details class="det-card v4-sec v4-life" id="v4-life">' +
+      '<summary class="det-sum"><span class="det-tt"><span class="det-title">초년 · 중년 · 말년 <small>인생 세 계절로 마무리</small></span>' +
+      '<span class="det-punch">' + lifePunch(ch) + '</span></span><span class="det-ico" aria-hidden="true"></span></summary>' +
+      '<div class="det-body">' +
       '<div class="punch-box"><span class="pb-k">한 줄 결론</span><p>' + lifePunch(ch) + '</p></div>' +
       '<p class="lead">사주는 인생을 한 그루 나무처럼 봅니다. 연주(年柱)는 초년의 뿌리, 월주·일주는 중년의 줄기, 시주는 말년의 열매 자리입니다.</p>' +
       '<div class="life-list">' + early + mid + late + '</div>' +
       '<p class="v4-note">근거: 연주·월주·일주·시주의 지지 십성과 십이운성, 그리고 10년 대운의 흐름입니다. 시주를 모르면 말년은 일지와 말년 대운으로 안내합니다.</p>' +
-      '</section>';
+      '</div></details>';
   }
 
   /* ---------- 💕 애정·인연운 (도화·홍염 · 2027 정미년 인연 흐름) ---------- */
@@ -5711,6 +5779,9 @@ var KoniV4 = (function () {
       best: bestM, worst: worstM, bestWhy: bestWhy, worstWhy: worstWhy,
       soloTip: soloTip, coupleTip: coupleTip, basisNote: basisNote,
       cardPunch: band.tag + (bestClear ? " · 인연의 달 " + bestM.month + "월" : " · 인연 포인트"),
+      line: band.tag + (bestClear ? " — " + bestM.month + "월이 인연의 달" : ""),
+      badge: grade + " 매력 카드" + (bestClear ? " · " + bestM.month + "월 인연의 달" : ""),
+      brief: grade + " 매력 카드" + (bestClear ? " · " + bestM.month + "월 인연의 달" : " · " + band.tag),
       dayGood: dayGood, dayBad: dayBad, starStem: starStem, starBranch: starBranch,
       natalStar: natalStar, honglan: honglan, tianxi: tianxi, hlHits: hlHits, txHits: txHits, hlYear: hlYear, txYear: txYear,
       keywords: kws, grade: grade, charmPts: charmPts, lovePoint: lovePoint, sShort: sShort,
@@ -5719,15 +5790,23 @@ var KoniV4 = (function () {
     };
   }
   /* ---------- v2 공통 틀: 한 줄 결론 → 왜 이렇게 읽었나요?(<details>) → 해볼 일 하나 ---------- */
-  function v2Frame(id, cls, title, small, punchText, detailsHtml, actionHtml, topHtml, afterHtml){
-    return '<section class="v4-sec v2-block ' + (cls || '') + '" id="' + id + '">' +
-      '<h3>' + title + (small ? ' <small>' + small + '</small>' : '') + '</h3>' +
-      (topHtml || '') +
-      '<div class="punch-box"><span class="pb-k">한 줄 결론</span><p>' + esc(punchText) + '</p></div>' +
-      '<details class="v2-why"><summary>왜 이렇게 읽었나요?</summary><div class="v2-why-body">' + detailsHtml + '</div></details>' +
-      (afterHtml || '') +
-      (actionHtml || '') +
-    '</section>';
+  function v2Frame(id, cls, title, small, punchText, detailsHtml, actionHtml, topHtml, afterHtml, briefText){
+    return '<details class="det-card v2-block ' + (cls || '') + '" id="' + id + '">' +
+      '<summary class="det-sum">' +
+        '<span class="det-tt">' +
+          '<span class="det-title">' + title + '</span>' +
+          (briefText ? '<span class="det-punch">' + esc(briefText) + '</span>' : '') +
+          (small ? '<span class="det-sub">' + small + '</span>' : '') +
+        '</span>' +
+        '<span class="det-ico" aria-hidden="true"></span>' +
+      '</summary>' +
+      '<div class="det-body">' +
+        (topHtml || '') +
+        '<div class="punch-box"><span class="pb-k">한 줄 결론</span><p>' + esc(punchText) + '</p></div>' +
+        '<details class="v2-why"><summary>왜 이렇게 읽었나요?</summary><div class="v2-why-body">' + detailsHtml + '</div></details>' +
+        (afterHtml || '') +
+        (actionHtml || '') +
+      '</div></details>';
   }
   function whyList(items){
     return '<ul class="v2-list">' + items.filter(Boolean).map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>';
@@ -5787,12 +5866,15 @@ var KoniV4 = (function () {
     ];
     if (!ch.hasHour) items.push('<b>시주 미상</b>: 3기둥(년·월·일) 기준이라 시주에 숨은 십성·격국 보강은 빠졌습니다.');
     items.push('<p class="v2p"><b>가장 강한 십성(참고) — ' + E.TEN_GODS_HANJA[ch.topTG] + '(' + E.TEN_GODS[ch.topTG] + ')</b>: ' + plainify(C.CAREER[E.CATS[ch.topCat]]) + '</p>');
-    return { punch: punch, type: t, items: items, tile: GYEOK_NAME[mainTG].replace(/\(.*\)/, '') + ' · ' + t.name };
+    return { punch: punch, type: t, items: items, tile: GYEOK_NAME[mainTG].replace(/\(.*\)/, '') + ' · ' + t.name,
+      line: tie ? typeLine.replace(/\.$/, '') : t.line,
+      badge: GYEOK_NAME[mainTG].replace(/\(.*\)/, '') + (combos.length ? ' · ' + combos[0].k : ''),
+      brief: (combos.length ? combos[0].k + ' · ' : '') + typeLine.replace(/\.$/, '') };
   }
   function jobSection(ch){
     var j = jobAnalysis(ch);
     return v2Frame('v4-job', 'v2-job', '🏢 직업·사업운', '월령 격국 + 십성 조합', j.punch,
-      whyList(j.items), v2Act('해볼 일 하나', [j.type.act]));
+      whyList(j.items), v2Act('해볼 일 하나', [j.type.act]), '', '', j.brief);
   }
 
   /* ---------- 💰 재물운 (용신 관계 · 식상생재 · 감당력 · 재고 보조) ---------- */
@@ -5830,12 +5912,15 @@ var KoniV4 = (function () {
     };
     var act = ACT[wt] + (yRel === "기신" ? " 큰 지출은 하루 묵혀 결정하세요." : "");
     return { punch: punch, items: items, action: act, wt: wt, yRel: yRel, saengjae: saengjae,
-      tile: WEALTH_SHORT[wt].split('·')[0].trim() + (c2 ? ' · 재성 ' + yRel : '') };
+      tile: WEALTH_SHORT[wt].split('·')[0].trim() + (c2 ? ' · 재성 ' + yRel : ''),
+      line: MONEY_SHORT[wt],
+      badge: c2 ? (WEALTH_SHORT[wt].replace(/\(.*\)/, '') + ' · 재성 ' + yRel) : WEALTH_SHORT[wt],
+      brief: c2 ? (WEALTH_SHORT[wt].replace(/\(.*\)/, '') + ' · 재성 ' + yRel) : WEALTH_SHORT[wt] };
   }
   function moneySection(ch){
     var m = moneyAnalysis(ch);
     return v2Frame('v4-money', 'v2-money', '💰 재물운', '용신 관계 · 식상생재 · 감당력', m.punch,
-      whyList(m.items), v2Act('해볼 일 하나', [m.action]));
+      whyList(m.items), v2Act('해볼 일 하나', [m.action]), '', '', m.brief);
   }
 
   /* ---------- 🩺 건강운 (월령·지장간 균형 · 전통 대응표 참고 · 진단 아님) ---------- */
@@ -5864,12 +5949,15 @@ var KoniV4 = (function () {
     ];
     if (!ch.hasHour) items.push('<b>시주 미상</b>: 3기둥(년·월·일) 기준이라 시지·시간의 오행은 빠졌습니다.');
     var action = "생활 습관 하나 — " + habit + " / 식탁에는 " + C.LUCKY[ch.lackElem].food + "을 곁들여 보세요.";
-    return { punch: punch, items: items, action: action, tile: '월령 ' + E.BRANCHES[mBr] + ' · ' + E.OHANG_KO[maxE] + '↑ ' + E.OHANG_KO[minE] + '↓' };
+    return { punch: punch, items: items, action: action, tile: '월령 ' + E.BRANCHES[mBr] + ' · ' + E.OHANG_KO[maxE] + '↑ ' + E.OHANG_KO[minE] + '↓',
+      line: E.OHANG_KO[maxE] + ' 많고 ' + E.OHANG_KO[minE] + ' 적은 결 — 온기와 수면 먼저',
+      badge: '월령 ' + E.BRANCHES[mBr] + ' · ' + E.OHANG_KO[maxE] + '↑ ' + E.OHANG_KO[minE] + '↓',
+      brief: '월령 ' + branchKo(mBr) + ' ' + oh(mElem) + ' 계절 · ' + E.OHANG_KO[maxE] + ' 많고 ' + E.OHANG_KO[minE] + ' 적음' };
   }
   function healthSection(ch){
     var h = healthAnalysis(ch);
     return v2Frame('v4-health', 'v2-health', '🩺 건강운', '월령·지장간 균형 · 전통 대응표 참고', h.punch,
-      whyList(h.items), v2Act('해볼 일 하나', [h.action]));
+      whyList(h.items), v2Act('해볼 일 하나', [h.action]), '', '', h.brief);
   }
 
   /* ---------- 💕 애정·인연운 (공유 캡처 카드 + 통일 틀) ---------- */
@@ -5916,7 +6004,7 @@ var KoniV4 = (function () {
         : '<div class="lv-month worst"><b>⚠ 말 조심할 달</b><span class="lv-why lv-none">' + esc(a.worstWhy) + '</span></div>') +
       '</div>';
     var act = v2Act('해볼 일 하나', [a.soloTip, a.coupleTip]);
-    return v2Frame('v4-love', 'v4-love v2-love', '💕 애정·인연운', '도화·홍염 · 2027 정미년 인연 흐름', a.punch, detail, act, loveCardHtml(ch, a), after);
+    return v2Frame('v4-love', 'v4-love v2-love', '💕 애정·인연운', '도화·홍염 · 2027 정미년 인연 흐름', a.punch, detail, act, loveCardHtml(ch, a), after, a.brief);
   }
 
   /* ---------- 2027 신년운 12개월 지도 (월건 버튼 → 해석 근거 + 준비할 일) ---------- */
@@ -5995,11 +6083,21 @@ var KoniV4 = (function () {
       '</div>';
   }
 
-  /* ---------- v4 상세 섹션: 10년 대운 ---------- */
+  /* ---------- v4 상세 섹션: 직업·재물·건강·인연 (기본 접힘 토글) ---------- */
+  function coreSections(ch){
+    var h="";
+    h += jobSection(ch);
+    h += moneySection(ch);
+    h += healthSection(ch);
+    h += loveSection(ch);
+    return h;
+  }
+
+  /* ---------- v4 상세 섹션: 10년 대운 · 초년·중년·말년 (기본 접힘 토글) ---------- */
   function extraSections(ch){
     var an=daeunAnalysis(ch), d=an.d;
     var h="";
-    h += '<section class="v4-sec" id="v4-daeun"><h3>10년 대운 大運 <small>인생의 큰 계절</small></h3>';
+    h += '<details class="det-card v4-sec" id="v4-daeun"><summary class="det-sum"><span class="det-tt"><span class="det-title">10년 대운 大運 <small>인생의 큰 계절</small></span><span class="det-punch">' + punch(ch, "daeun") + '</span></span><span class="det-ico" aria-hidden="true"></span></summary><div class="det-body">';
     h += '<div class="punch-box"><span class="pb-k">한 줄 결론</span><p>' + punch(ch, "daeun") + '</p></div>';
     if(!d.ok){
       h += '<p class="lead">대운(大運)은 10년마다 바뀌는 인생의 큰 계절입니다. 태어난 해가 절입표(1929~2027) 범위를 벗어나면 정확히 계산할 수 없어, 이 자리는 미산출로 두고 아래 2027년 월별 흐름으로 대신 안내드립니다.</p>';
@@ -6022,12 +6120,8 @@ var KoniV4 = (function () {
         '</div>';
       h += '<p class="v4-note">계산 규칙: ' + (d.forward ? "순행" : "역행") + ' · 대운수 ' + d.startAge + '세(절입까지 ' + d.diffDays + '일 ÷ 3) · ' + RULE + '. 대운의 간지는 월주에서 순행·역행으로 이어 붙이고, 바뀌는 해는 태어난 달·일 기준입니다.</p>';
     }
-    h += '</section>';
+    h += '</div></details>';
 
-    h += jobSection(ch);
-    h += moneySection(ch);
-    h += healthSection(ch);
-    h += loveSection(ch);
     h += lifeSection(ch);
     return h;
   }
@@ -6374,7 +6468,7 @@ var KoniV4 = (function () {
       return;
     }
     var el=document.getElementById(j);
-    if(el){ try{ el.scrollIntoView({behavior:"smooth",block:"start"}); }catch(e){ el.scrollIntoView(); } }
+    if(el){ if(el.tagName==="DETAILS") el.open=true; try{ el.scrollIntoView({behavior:"smooth",block:"start"}); }catch(e){ el.scrollIntoView(); } }
   });
 
   /* 2027 12개월 지도 — 달 버튼을 누르면 해석 근거·준비할 일 패널 갱신 */
@@ -6399,7 +6493,7 @@ var KoniV4 = (function () {
   if(entryBox) entryBox.innerHTML=worryEntry();
 
   return { compute:compute, daeun:daeun, sinsal:sinsal, compat:compat,
-           extraSections:extraSections, topSections:topSections, showCompat:showCompat,
+           extraSections:extraSections, coreSections:coreSections, topSections:topSections, showCompat:showCompat,
            punch:punch, balance:balance, worryPunch:worryPunch, loveAnalysis:loveAnalysis, loveSection:loveSection,
            jobAnalysis:jobAnalysis, moneyAnalysis:moneyAnalysis, healthAnalysis:healthAnalysis,
            monthMapHtml:monthMapHtml, monthMapData:monthMapData,
