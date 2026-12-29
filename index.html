@@ -5774,17 +5774,19 @@ var KoniV4 = (function () {
       coop: { name: "동업·현장형", line: "몸으로 부대끼며 역할을 나누는 현장·동업 자리가 결에 맞아요.", act: "협업·동업 전에 역할과 수익 배분을 글로 남기고, 보증은 서지 마세요." }
     };
     var t = TYPE[top];
-    var punch = "월령 " + GYEOK_NAME[mainTG] + (combos.length ? " + " + combos[0].k : "") + " — " + t.name + "이 결에 맞습니다.";
+    var tie = order.length > 1 && Math.abs(fit[order[0]] - fit[order[1]]) < 0.01;
+    var typeLine = tie ? (t.name + "과 " + TYPE[order[1]].name + "이 함께 맞습니다.") : (t.name + "이 결에 맞습니다.");
+    var punch = "월령 " + GYEOK_NAME[mainTG] + (combos.length ? " + " + combos[0].k : "") + " — " + typeLine;
     var items = [
       '<b>월령 격국</b>: 월지 ' + branchKo(ch.mBranch) + ' 본기 ' + stemKo(E.HIDDEN[ch.mBranch][0]) + ' = ' + tgKo(mainTG) + ' → ' + GYEOK_NAME[mainTG],
       '<b>십성 분포</b>: 비겁 ' + cc[0] + ' · 식상 ' + cc[1] + ' · 재성 ' + cc[2] + ' · 관성 ' + cc[3] + ' · 인성 ' + cc[4] + ' (일간 제외 ' + (ch.hasHour ? 7 : 5) + '글자)',
       combos.length ? '<b>십성 조합</b>: ' + combos.map(function (c) { return c.t; }).join(' / ') : '<b>십성 조합</b>: 뚜렷한 조합 없음 — 월령 격국과 강약을 중심으로 봤습니다.',
       '<b>일간 감당력</b>: 일간을 돕는 기운 ' + pct(ch.strengthPct) + '% → ' + ch.level + '. ' + C.LEVEL_CAREER[ch.level],
-      '<b>환경 점수(참고)</b>: 조직 ' + fit.org.toFixed(1) + ' · 독립 ' + fit.indep.toFixed(1) + ' · 사업 ' + fit.biz.toFixed(1) + ' · 동업 ' + fit.coop.toFixed(1),
+      '<b>환경 점수(참고)</b>: 조직 ' + fit.org.toFixed(1) + ' · 독립 ' + fit.indep.toFixed(1) + ' · 사업 ' + fit.biz.toFixed(1) + ' · 동업 ' + fit.coop.toFixed(1) + (tie ? ' — 1⋅2위가 동점이라 두 환경 모두 가능한 결로 봤습니다.' : ''),
       '<b>단정하지 않은 것</b>: 정관=공무원, 편재=창업처럼 한 글자로 직업을 정하지 않았습니다. 월령 격국과 십성 조합으로 어떤 환경이 맞는지만 봤습니다.'
     ];
     if (!ch.hasHour) items.push('<b>시주 미상</b>: 3기둥(년·월·일) 기준이라 시주에 숨은 십성·격국 보강은 빠졌습니다.');
-    items.push('<p class="v2p">' + plainify(C.CAREER[E.CATS[ch.topCat]]) + '</p>');
+    items.push('<p class="v2p"><b>가장 강한 십성(참고) — ' + E.TEN_GODS_HANJA[ch.topTG] + '(' + E.TEN_GODS[ch.topTG] + ')</b>: ' + plainify(C.CAREER[E.CATS[ch.topCat]]) + '</p>');
     return { punch: punch, type: t, items: items, tile: GYEOK_NAME[mainTG].replace(/\(.*\)/, '') + ' · ' + t.name };
   }
   function jobSection(ch){
